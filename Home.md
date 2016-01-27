@@ -9,3 +9,7 @@ r2.7 changes:
 * Shaw Test Team specific: Added TT-Test SharePoint Meta data tags
 * Fixed an issue where updates were alerted from the wrong GitHub Branch
 * Various bug fixes and refactorings
+
+Dev changes:
+* removed logger, as never used
+* moved reg stuff to util
