@@ -3,6 +3,7 @@ Using for notes for now.
 
 
 r2.7 changes:
-* Removed Message Box that appears after saving the session.
 * Added timer that shows how long the session has been in progress for to UI
+* Can see a thumbnail of screenshots after taking them
+* Removed Message Box that appears after saving the session.
 * Fixed an issue where updates were alerted from the wrong GitHub Branch
