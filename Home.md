@@ -7,3 +7,4 @@ r2.7 changes:
 * Can see a thumbnail of screenshots after taking them
 * Removed Message Box that appears after saving the session.
 * Fixed an issue where updates were alerted from the wrong GitHub Branch
+* Various bug fixes and refactorings
